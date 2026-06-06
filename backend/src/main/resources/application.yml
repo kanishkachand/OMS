@@ -1,0 +1,36 @@
+server:
+  port: 8088
+
+spring:
+  profiles:
+    active: dev
+
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+
+# JWT Configuration
+app:
+  jwt:
+    secret: "b3JkZXItbWFuYWdlbWVudC1zeXN0ZW0tc2VjcmV0LWtleS1mb3ItaHMyNTYtYWxnb3JpdGhtLW11c3QtYmUtYXQtbGVhc3QtMjU2LWJpdHM="
+    access-token-expiry-ms: 86400000    # 24 hours
+    refresh-token-expiry-ms: 604800000  # 7 days
+
+  cors:
+    allowed-origins: "http://localhost:5174,http://localhost:5173,http://localhost:3000"
+    allowed-methods: "GET,POST,PUT,PATCH,DELETE,OPTIONS"
+    allowed-headers: "*"
+    max-age: 3600
+
+# Logging
+logging:
+  level:
+    com.oms: DEBUG
+    org.springframework.security: INFO

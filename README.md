@@ -9,18 +9,6 @@ Built with Java 26, Spring Boot 3, React 19, Material UI, and PostgreSQL.
 - **State Machine**: enforced order lifecycle (DRAFT → SUBMITTED → REJECTED/RETURNED/COMPLETED).
 - **Security**: JWT stateless authentication, role-based access control (RBAC).
 
-## Getting Started (Docker)
-
-Ensure you have Docker and Docker Compose installed.
-
-```bash
-docker-compose up --build -d
-```
-
-Access the application:
-- Frontend: `http://localhost`
-- Backend API Docs: `http://localhost:8080/swagger-ui.html`
-
 ## Demo Accounts
 
 All demo accounts have the password: `password`
